@@ -1,5 +1,25 @@
 [
   {
+    "id": "plan-kant",
+    "org": "KANT",
+    "topic": "Physical AI 1~8강 강의 자료·실습 사이트 제작"
+  },
+  {
+    "id": "plan-daejeon-center",
+    "org": "대전중장년지원센터",
+    "topic": "AI 업무 자동화 교안 제작"
+  },
+  {
+    "id": "plan-ilsan-paik",
+    "org": "일산백병원",
+    "topic": "간호·행정 직원 대상 ChatGPT 실습 교안 제작"
+  },
+  {
+    "id": "plan-ozcoding",
+    "org": "오즈코딩스쿨",
+    "topic": "Claude Code 바이브코딩 특강 교안 제작"
+  },
+  {
     "id": "plan-gmarket",
     "org": "지마켓",
     "topic": "비개발자 대상 Claude Code 교안 제작"

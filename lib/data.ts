@@ -15,7 +15,7 @@ import calendarCurriculum from "./calendar-curriculum.json"
 import clientLogos from "./client-logos.json"
 import extraOrgLogos from "./org-logos.json"
 
-export const calendarUpdatedAt = "2026-11-21"
+export const calendarUpdatedAt = "2026-12-22"
 export const activityStartDate = "2025-11-01"
 
 export const clients: { name: string; logo: string }[] = clientLogos

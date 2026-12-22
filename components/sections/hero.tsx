@@ -10,8 +10,15 @@ export function Hero() {
       className="mx-auto grid max-w-6xl items-center gap-10 px-6 pt-14 pb-10 lg:grid-cols-12"
     >
       <div className="lg:col-span-7">
+        <p className="mb-5 inline-flex w-fit max-w-full items-center gap-2 rounded-full bg-brand/10 px-3 py-1 text-xs font-semibold break-keep text-brand sm:px-3.5 sm:py-1.5 sm:text-sm">
+          <span
+            className="size-1.5 shrink-0 rounded-full bg-brand"
+            aria-hidden="true"
+          />
+          현 KANT Physical AI Robotics Engineer 2기 강사
+        </p>
         <h1 className="text-[clamp(1.5rem,7.5vw,3rem)] leading-[1.12] font-extrabold tracking-tight sm:text-5xl">
-          새로운 AI에
+          새로운 분야에
           <br />
           <span className="text-brand">친근하게 다가갈 수 있게</span>
           <br />
